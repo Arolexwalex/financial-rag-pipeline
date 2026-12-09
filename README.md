@@ -1,3 +1,5 @@
+[![CI](https://github.com/Arolexwalex/financial-rag-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Arolexwalex/financial-rag-pipeline/actions/workflows/ci.yml)
+
 # Grounded Financial Filings RAG & Evaluation Pipeline
 
 A local-first Retrieval-Augmented Generation (RAG) and evaluation pipeline for financial reports and internal treasury/risk policies. Every answer includes chunk-level source citations, unsupported questions trigger explicit refusals rather than guesses, and a repeatable benchmark suite tracks answer, citation, and refusal accuracy.
