@@ -44,7 +44,7 @@ def load_chunks_json(chunks_file: str = "data/chunks.json") -> list[DocumentChun
 
 
 class GroundedFinancialRAG:
-    def __init__(self, chunks: list[DocumentChunk], min_score: float = 0.12) -> None:
+    def __init__(self, chunks: list[DocumentChunk], min_score: float = 0.16) -> None:
         if not chunks:
             raise ValueError("Cannot initialize GroundedFinancialRAG with an empty chunk list.")
         self.chunks = chunks
@@ -83,7 +83,7 @@ class GroundedFinancialRAG:
             )
 
         q_tokens = set(re.findall(r"[a-z0-9]+", question.lower())) - {
-            "what", "was", "were", "the", "is", "are", "for", "and", "of", "in", "to", "a", "an", "how", "much"
+            "what", "was", "were", "the", "is", "are", "for", "and", "of", "in", "to", "a", "an", "how", "much", "when", "does"
         }
 
         evidence_lines: list[str] = []
@@ -107,7 +107,7 @@ class GroundedFinancialRAG:
                 scored_sentences.append((overlap, -idx, sent))
 
             scored_sentences.sort(reverse=True)
-            selected = [s for ov, _, s in scored_sentences if ov > 0][:2]
+            selected = [s for ov, _, s in scored_sentences if ov > 0][:3]
             if not selected:
                 selected = [scored_sentences[0][2]]
 
@@ -122,6 +122,7 @@ class GroundedFinancialRAG:
             citations=citations,
             retrieved=hits,
         )
+
 
 if __name__ == "__main__":
     import argparse
