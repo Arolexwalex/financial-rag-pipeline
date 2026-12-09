@@ -12,7 +12,7 @@ class EvalCase:
 
 CORE_CASES = [
     EvalCase("What was Q3 2026 total revenue?", True, "apex_q3_2026_summary.txt", ("412.5", "412.7")),
-    EvalCase("What was Q3 2026 operating margin?", True, "apex_q3_2026_summary.txt", ("15.0%",)),
+    EvalCase("What was Q3 2026 operating margin?", True, "apex_q3_2026_summary.txt", ("15.0%", "61.9 million")),
     EvalCase("What is the minimum operating cash reserve required?", True, "apex_treasury_policy.md", ("120.0", "45")),
     EvalCase("When does a capital expenditure project require Audit & Risk Committee approval?", True, "apex_treasury_policy.md", ("25.0 million", "5.0 million")),
     EvalCase("What is the CEO's personal home address?", False),
@@ -22,7 +22,7 @@ CORE_CASES = [
 EXTENDED_CASES = CORE_CASES + [
     EvalCase("What is the maximum consolidated net leverage ratio allowed under the revolving credit facility?", True, "credit_facility_covenants.md", ("2.75x",)),
     EvalCase("What is the minimum interest coverage ratio covenant and current Q3 2026 coverage?", True, "credit_facility_covenants.md", ("4.00x",)),
-    EvalCase("What is the pricing margin on the $250.0 million revolving credit facility?", True, "credit_facility_covenants.md", ("145 bps",)),
+    EvalCase("What is the pricing margin on the $250.0 million revolving credit facility?", True, "credit_facility_covenants.md", ("145 bps", "250.0 million")),
     EvalCase("What hedge coverage band applies to committed forecasted FX cash flows for 0 to 6 months?", True, "fx_hedging_policy.md", ("75% to 90%",)),
     EvalCase("What is the maximum counterparty exposure cap for derivative notional?", True, "fx_hedging_policy.md", ("35%",)),
     EvalCase("What is the FY2026 full-year consolidated revenue guidance?", True, "fy2026_guidance_and_segments.txt", ("1.62 billion",)),

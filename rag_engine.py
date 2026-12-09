@@ -107,7 +107,7 @@ class GroundedFinancialRAG:
                 scored_sentences.append((overlap, -idx, sent))
 
             scored_sentences.sort(reverse=True)
-            selected = [s for ov, _, s in scored_sentences if ov > 0][:3]
+            selected = [s for ov, _, s in scored_sentences if ov > 0][:4]
             if not selected:
                 selected = [scored_sentences[0][2]]
 
