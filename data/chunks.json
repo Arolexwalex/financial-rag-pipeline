@@ -28,5 +28,59 @@
     "source": "apex_treasury_policy.md",
     "page_or_section": "full document",
     "text": "non-USD net exposures exceeding $5.0 million over the next two quarters require forward or collar hedging covering 50% to 75% of notional exposure. - Speculative FX trading without an underlying commercial exposure is strictly prohibited. ## Capital Allocation - Single non-recurring capital expenditure projects above $25.0 million require Audit & Risk Committee approval."
+  },
+  {
+    "chunk_id": "credit_facility_covenants.md#c1",
+    "source": "credit_facility_covenants.md",
+    "page_or_section": "full document",
+    "text": "# Senior Revolving Credit Facility - Covenant & Liquidity Schedule (FY2026) ## Facility Overview - **Facility Size:** $250.0 million senior unsecured revolving credit facility maturing November 2029. - **Drawn Balance (as of Q3 2026):** $65.0 million ($185.0 million undrawn availability). - **Applicable Margin:** SOFR + 145 bps at current leverage tier. ## Financial Maintenance Covenants 1. **Maximum Consolidated"
+  },
+  {
+    "chunk_id": "credit_facility_covenants.md#c2",
+    "source": "credit_facility_covenants.md",
+    "page_or_section": "full document",
+    "text": "rent leverage tier. ## Financial Maintenance Covenants 1. **Maximum Consolidated Net Leverage Ratio:** Must not exceed 2.75x trailing twelve-month (TTM) Adjusted EBITDA at any quarter-end. Current Q3 2026 ratio stands at 1.15x. 2. **Minimum Interest Coverage Ratio:** TTM Adjusted EBITDA to consolidated cash interest expense must remain at or above 4.00x. Current Q3 2026 coverage is 9.40x. 3. **Restricted Payments &"
+  },
+  {
+    "chunk_id": "credit_facility_covenants.md#c3",
+    "source": "credit_facility_covenants.md",
+    "page_or_section": "full document",
+    "text": "at or above 4.00x. Current Q3 2026 coverage is 9.40x. 3. **Restricted Payments & Share Repurchases:** Permitted without lender consent provided pro-forma net leverage remains below 2.00x and aggregate liquidity exceeds $100.0 million."
+  },
+  {
+    "chunk_id": "fx_hedging_policy.md#c1",
+    "source": "fx_hedging_policy.md",
+    "page_or_section": "full document",
+    "text": "# Corporate FX & Interest Rate Hedging Policy (Policy FIN-402) ## Governance & Risk Limits - **Objective:** Protect operating margins and cash flows against transactional foreign-exchange volatility and floating-rate debt exposure without speculative positioning. - **Permitted Instruments:** Deliverable FX forwards, zero-cost collars, and plain-vanilla interest rate swaps executed exclusively with approved"
+  },
+  {
+    "chunk_id": "fx_hedging_policy.md#c2",
+    "source": "fx_hedging_policy.md",
+    "page_or_section": "full document",
+    "text": "ollars, and plain-vanilla interest rate swaps executed exclusively with approved investment-grade counterparties (minimum S&P rating A-). - **Prohibited Instruments:** Leveraged knock-in/knock-out structures, naked options, and cryptocurrency derivatives are strictly prohibited. ## Hedge Coverage Bands - **Committed Forecasted FX Cash Flows (0-6 Months):** 75% to 90% hedged via forward contracts. - **Anticipated FX"
+  },
+  {
+    "chunk_id": "fx_hedging_policy.md#c3",
+    "source": "fx_hedging_policy.md",
+    "page_or_section": "full document",
+    "text": "lows (0-6 Months):** 75% to 90% hedged via forward contracts. - **Anticipated FX Cash Flows (7-12 Months):** 40% to 65% hedged. - **Floating-Rate Debt Exposure:** Minimum 60% of drawn floating-rate principal must be fixed or capped when benchmark rates exceed 4.50%. - **Counterparty Exposure Cap:** No single banking counterparty may hold more than 35% of total mark-to-market derivative notional."
+  },
+  {
+    "chunk_id": "fy2026_guidance_and_segments.txt#c1",
+    "source": "fy2026_guidance_and_segments.txt",
+    "page_or_section": "full document",
+    "text": "Apex Industrial Corp - FY2026 Full-Year Guidance & Segment Outlook 1. Full-Year Revenue & Margin Guidance - Management reaffirms FY2026 consolidated revenue guidance of $1.62 billion to $1.66 billion, representing 7.5% year-over-year organic growth at the midpoint. - Full-year consolidated operating margin is projected between 14.8% and 15.3%, supported by automated plant throughput and normalized freight rates. -"
+  },
+  {
+    "chunk_id": "fy2026_guidance_and_segments.txt#c2",
+    "source": "fy2026_guidance_and_segments.txt",
+    "page_or_section": "full document",
+    "text": "d 15.3%, supported by automated plant throughput and normalized freight rates. - Free cash flow conversion is targeted at 78% to 82% of Adjusted Net Income, with full-year capital expenditures budgeted at $58.0 million. 2. Segment Breakdown (Q3 2026 Run-Rate) - Precision Automation Systems: $248.5 million quarterly revenue (+11.2% YoY), 18.4% segment operating margin. - Fluid & Thermal Controls: $164.2 million"
+  },
+  {
+    "chunk_id": "fy2026_guidance_and_segments.txt#c3",
+    "source": "fy2026_guidance_and_segments.txt",
+    "page_or_section": "full document",
+    "text": "YoY), 18.4% segment operating margin. - Fluid & Thermal Controls: $164.2 million quarterly revenue (+4.1% YoY), 12.6% segment operating margin. - Backlog & Book-to-Bill: Quarter-end firm backlog reached $712.0 million with a consolidated book-to-bill ratio of 1.08x."
   }
 ]
